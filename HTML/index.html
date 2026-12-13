@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Amal &amp; Meenakshi · 7 February 2027</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="Join us to celebrate the wedding of Amal & Meenakshi on Sunday, 7 February 2027 at Younus Convention Centre, Kollam.">
+    <meta property="og:title" content="Amal & Meenakshi · 7 February 2027">
+    <meta property="og:description" content="Wedding at Younus Convention Centre, Kollam · Reception at Lekshman Palace Hotel, Eravipuram">
+    <meta property="og:image" content="images/our-photos/invitation-art.jpg">
+    <meta name="theme-color" content="#000000">
+    <link rel="icon" href="images/logo/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="images/logo/png/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="images/logo/png/apple-touch-icon.png">
+
+    <!-- Template CSS -->
+    <link rel="stylesheet" href="css/bootstrap.css" type="text/css">
+    <link rel="stylesheet" href="css/animate.css" type="text/css">
+    <link rel="stylesheet" href="css/owl.carousel.css" type="text/css">
+    <link rel="stylesheet" href="css/magnific-popup.css" type="text/css">
+    <link rel="stylesheet" href="css/jquery.countdown.css" type="text/css">
+    <link rel="stylesheet" href="css/style.css" type="text/css">
+    <link rel="stylesheet" href="css/animsition.min.css" type="text/css">
+    <link rel="stylesheet" href="css/colors/mocha.css" type="text/css" id="colors">
+
+    <!-- Fonts + Amal & Meenakshi theme -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Pinyon+Script&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/amal-meenakshi.css?v=20261213a-noring" type="text/css">
+    <link rel="stylesheet" href="css/am-motion.css?v=20261213a" type="text/css">
+    <script src="js/am-motion.js?v=20261213a"></script>
+    <script src="js/am-scratch.js?v=20261213a"></script>
+    <script>
+        // Turns a missing photo into a styled "add photo" holder.
+        try{if(localStorage.getItem('am-date-revealed')!=='1')document.documentElement.classList.add('am-date-locked');}catch(e){document.documentElement.classList.add('am-date-locked');}
+    function amEmpty(img) { var p = img.parentNode; p.classList.add('ph-empty'); p.removeAttribute('href'); img.remove(); }
+    </script>
+</head>
+
+<body id="homepage" class="am-site">
+
+    <!-- intro: animated logo, shown once per visit until the page has loaded (click to skip) -->
+    <div id="am-intro" aria-hidden="true"><img src="images/logo/logo-animated-dark.svg" alt=""></div>
+    <script>
+        (function () {
+            var el = document.getElementById('am-intro'), t0 = Date.now(), gone = false;
+            var seen = false; try { seen = sessionStorage.getItem('amIntro') === '1'; sessionStorage.setItem('amIntro', '1'); } catch (e) {}
+            var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+            var MIN = seen ? 0 : (reduce ? 1200 : 3400);   // the logo animation takes ~2.8s
+            if (seen) { el.remove(); return; }
+            function hide() {
+                if (gone) return; gone = true;
+                el.classList.add('am-intro-done');
+                setTimeout(function () { el.remove(); }, 900);
+            }
+            function ready() { setTimeout(hide, Math.max(0, MIN - (Date.now() - t0))); }
+            if (document.readyState === 'complete') ready(); else window.addEventListener('load', ready);
+            el.addEventListener('click', hide);
+            setTimeout(hide, 9000);                         // never block the page on a slow load
+        })();
+    </script>
+
+    <div id="wrapper">
+
+        <!-- header -->
+        <header>
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-12">
+                        <div id="logo">
+                            <a href="#wrapper" class="js-scroll">
+                                <img class="am-logo" src="images/logo/logo-dark.svg" alt="Amal &amp; Meenakshi" width="131" height="72">
+                            </a>
+                        </div>
+
+                        <span id="menu-btn"></span>
+
+                        <a href="#section-rsvp" class="am-rsvp-btn js-scroll">RSVP</a>
+
+                        <nav>
+                            <ul id="mainmenu">
+                                <li class="active"><a href="#wrapper">Home</a></li>
+                                <li><a href="#section-event">Events</a></li>
+                                <li><a href="#section-bride">Couple</a></li>
+                                <li><a href="#section-moments">Our Story</a></li>
+                                <li><a href="#section-rsvp">RSVP</a></li>
+                                <li><a href="#section-wishes">Guest Book</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <div id="content" class="no-bottom no-top">
+
+            <!-- HERO (layout 3: full-screen photo slideshow + script names) -->
+            <section id="am-hero" class="full-height relative text-light no-top no-bottom">
+                <div class="am-hero-slides" aria-hidden="true"></div>
+                <video class="am-hero-video" autoplay muted loop playsinline preload="auto" aria-hidden="true"><source src="images/our-photos/hero-video.mp4" type="video/mp4"></video>
+                <div class="am-hero-inner">
+                    <div class="container text-center">
+                        <p class="am-hero-kicker">The wedding of</p>
+                        <h1 class="am-hero-script">
+                            <span class="n1">Amal</span>
+                            <span class="amp">&amp;</span>
+                            <span class="n2">Meenakshi</span>
+                        </h1>
+                        <p class="am-eyebrow am-hero-date"><span class="am-revealed-only">Sunday · 07 · 02 · 2027 &nbsp;|&nbsp; </span>Kollam<span class="am-locked-only"> · Kerala</span></p>
+                        <a href="#section-rsvp" class="am-btn-outline js-scroll">Will you be there? &nbsp;→</a>
+                    </div>
+                </div>
+                <a href="#section-event" class="am-scroll-cue js-scroll" aria-label="Scroll down"><span></span></a>
+            </section>
+
+            <!-- EVENTS: scratch-to-reveal date + the two functions -->
+            <section id="section-event" class="am-photo-bg am-events-bg text-light">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-12 text-center">
+                            <h2 class="am-deco"><span>You Are Invited</span></h2>
+                            <div class="am-scratch" id="am-scratch">
+                                <p class="am-scratch-hint am-locked-only">Scratch to know the wedding date</p>
+                                <div class="am-scratch-card">
+                                    <p class="am-script am-big-date">Sunday, 7 February 2027</p>
+                                    <canvas class="am-scratch-foil" aria-hidden="true"></canvas>
+                                </div>
+                                <button type="button" class="am-scratch-skip am-locked-only">or tap here to reveal</button>
+                            </div>
+                            <p class="am-blessing-line">“Your gracious presence and blessings would make this occasion truly special.”</p>
+                            <div class="spacer-double"></div>
+                        </div>
+                    </div>
+
+                    <div class="row am-events-pair">
+                        <div class="col-sm-6 am-event-text">
+                            <p class="am-eyebrow am-gold">The Wedding</p>
+                            <h3 class="am-event-title">Muhurtham</h3>
+                            <p class="am-event-meta"><span class="am-revealed-only">Sunday, 7 February 2027<br></span><strong>12:15 – 12:35 PM</strong><br>Younus Convention Centre, Kollam</p>
+                            <a class="am-btn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=VHWV%2BF23%2C+Asramam%2C+Kollam%2C+Kerala+691002">Get directions</a>
+                        </div>
+                        <div class="col-sm-6 am-event-text">
+                            <p class="am-eyebrow am-gold">The Celebration</p>
+                            <h3 class="am-event-title">Reception</h3>
+                            <p class="am-event-meta"><span class="am-revealed-only">Sunday, 7 February 2027<br></span><strong>5:30 PM onwards</strong><br>Lekshman Palace Hotel, Eravipuram</p>
+                            <a class="am-btn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=8.8622389%2C76.6205766">Get directions</a>
+                        </div>
+                    </div>
+
+                    <p class="text-center am-giftfree"><em>We are keeping this a gift free celebration — your presence is our gift.</em></p>
+                </div>
+            </section>
+
+            <!-- COUNTDOWN (kept as before) -->
+            <section id="section-countdown" class="am-dark text-light">
+                <div class="container text-center">
+                    <p class="am-eyebrow am-gold">Counting down to the muhurtham</p>
+                    <h2 class="am-title am-title-light">Until We Say Yes</h2>
+                    <div class="spacer-single"></div>
+                    <div id="amCountdown" class="am-countdown"></div>
+                </div>
+            </section>
+
+            <!-- BRIDE (layout 3: full-screen photo section) -->
+            <section id="section-bride" class="am-person-section am-photo-bg no-top no-bottom text-light" data-initial="M">
+                <div class="am-person-inner">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-md-8 col-md-offset-2 text-center">
+                                <p class="am-eyebrow am-gold">The Bride</p>
+                                <h2 class="am-person-name">Meenakshi</h2>
+                                <div class="am-rule"><i></i></div>
+                                <p class="am-person-parents">Daughter of <strong>Mr. Sreekumar S</strong> &amp; <strong>Mrs. Sindhu T</strong></p>
+                                <p class="am-person-address">Sreedarasnam, Sakthikulangara, Kollam</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- GROOM (layout 3: full-screen photo section) -->
+            <section id="section-groom" class="am-person-section am-photo-bg no-top no-bottom text-light" data-initial="A">
+                <div class="am-person-inner">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-md-8 col-md-offset-2 text-center">
+                                <p class="am-eyebrow am-gold">The Groom</p>
+                                <h2 class="am-person-name">Amal</h2>
+                                <div class="am-rule"><i></i></div>
+                                <p class="am-person-parents">Son of <strong>Mr. Ramachandran C</strong> &amp; <strong>Mrs. Ambily S</strong></p>
+                                <p class="am-person-address">Vishakam, Valathungal, Kollam</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ONCE UPON A TIME (childhood photo) -->
+            <section id="section-moments" class="am-cream am-then">
+                <div class="container">
+                    <div class="row text-center">
+                        <div class="col-md-12">
+                            <h2 class="am-title">Once Upon a Time</h2>
+                            <div class="am-rule am-rule-dark"><i></i></div>
+                        </div>
+                    </div>
+                    <figure class="am-then-photo">
+                        <img src="images/our-photos/childhood.jpg" alt="A black and white childhood photo of a young boy in a cap with his arm around a little girl in a lace dress" width="1233" height="1275" loading="lazy">
+                        <figcaption>Long before forever&hellip;</figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <!-- RSVP POLL -->
+            <section id="section-rsvp" class="am-dark text-light">
+                <div class="container">
+                    <div class="row text-center">
+                        <div class="col-md-12">
+                            <p class="am-eyebrow am-gold">Kindly respond</p>
+                            <h2 class="am-title am-title-light">Are You Coming?</h2>
+                            <div class="am-rule"><i></i></div>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-6">
+                            <form id="am-rsvp-form" class="am-form" novalidate>
+                                <label class="am-label" for="rsvp-name">Your name</label>
+                                <input id="rsvp-name" name="name" type="text" maxlength="60" required placeholder="e.g. Arjun">
+
+                                <span class="am-label">Will you join us?</span>
+                                <div class="am-choice" role="radiogroup">
+                                    <label><input type="radio" name="attending" value="yes" required><span>Joyfully coming</span></label>
+                                    <label><input type="radio" name="attending" value="maybe"><span>Maybe</span></label>
+                                    <label><input type="radio" name="attending" value="no"><span>Sorry, can't make it</span></label>
+                                </div>
+
+                                <div class="am-when-coming">
+                                    <div class="row">
+                                        <div class="col-xs-6">
+                                            <label class="am-label" for="rsvp-guests">Number of guests</label>
+                                            <select id="rsvp-guests" name="guests">
+                                                <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option>
+                                            </select>
+                                        </div>
+                                        <div class="col-xs-6">
+                                            <label class="am-label" for="rsvp-event">Attending</label>
+                                            <select id="rsvp-event" name="event">
+                                                <option value="Both">Wedding &amp; Reception</option>
+                                                <option value="Wedding">Wedding only</option>
+                                                <option value="Reception">Reception only</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <label class="am-label" for="rsvp-phone">Phone <span class="am-optional">(optional)</span></label>
+                                <input id="rsvp-phone" name="phone" type="tel" maxlength="20" placeholder="+91">
+
+                                <button type="submit" class="am-btn am-btn-gold">Send my response</button>
+                                <p class="am-form-msg" role="status" aria-live="polite"></p>
+                            </form>
+                        </div>
+
+                        <div class="col-md-5 col-md-offset-1">
+                            <div class="am-poll">
+                                <h3>Who's coming</h3>
+                                <p class="am-poll-total"><strong id="poll-guests">0</strong> guests confirmed so far</p>
+
+                                <div class="am-bar" data-key="yes">
+                                    <div class="am-bar-head"><span>Joyfully coming</span><b>0</b></div>
+                                    <div class="am-bar-track"><i></i></div>
+                                </div>
+                                <div class="am-bar" data-key="maybe">
+                                    <div class="am-bar-head"><span>Maybe</span><b>0</b></div>
+                                    <div class="am-bar-track"><i></i></div>
+                                </div>
+                                <div class="am-bar" data-key="no">
+                                    <div class="am-bar-head"><span>Can't make it</span><b>0</b></div>
+                                    <div class="am-bar-track"><i></i></div>
+                                </div>
+
+                                <p class="am-poll-note">Prefer WhatsApp? <a id="am-wa-link" target="_blank" rel="noopener" href="#">Send us a message</a></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- WISHES -->
+            <section id="section-wishes" class="am-photo-bg am-guestbook-bg text-light">
+                <div class="container">
+                    <div class="row text-center">
+                        <div class="col-md-12">
+                            <p class="am-eyebrow am-gold">Leave a little love</p>
+                            <h2 class="am-title am-title-light">Guest Book</h2>
+                            <div class="am-rule"><i></i></div>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-8 col-md-offset-2">
+                            <form id="am-wish-form" class="am-form" novalidate>
+                                <div class="row">
+                                    <div class="col-sm-5">
+                                        <label class="am-label" for="wish-name">Your name</label>
+                                        <input id="wish-name" name="name" type="text" maxlength="60" required placeholder="e.g. Arjun">
+                                    </div>
+                                    <div class="col-sm-7">
+                                        <label class="am-label" for="wish-message">Your message for the couple <span class="am-optional" id="wish-count">0 / 300</span></label>
+                                        <textarea id="wish-message" name="message" rows="2" maxlength="300" required placeholder="Write your blessings for Amal &amp; Meenakshi"></textarea>
+                                    </div>
+                                </div>
+                                <div class="text-center">
+                                    <button type="submit" class="am-btn am-btn-gold">Send my blessings</button>
+                                    <p class="am-form-msg" role="status" aria-live="polite"></p>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+
+                    <div id="am-wishes" class="am-wishes" aria-live="polite">
+                        <p class="am-wishes-empty">Be the first to send your wishes to Amal &amp; Meenakshi.</p>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+
+        <!-- FOOTER -->
+        <footer class="am-footer">
+            <div class="container text-center">
+                <div class="am-art" role="img" aria-label="Line drawing of the bride and groom"></div>
+                <p class="am-script am-footer-names">Amal &amp; Meenakshi</p>
+                <p class="am-eyebrow am-gold"><span class="am-revealed-only">07 · 02 · 2027 · </span>Kollam<span class="am-locked-only"> · Kerala</span></p>
+                <div class="am-rule"><i></i></div>
+                <p class="am-footer-small">With compliments from</p>
+                <p class="am-footer-from">ARDRA &amp; PARVATHY</p>
+                <p class="am-footer-contact">
+                    <a href="tel:+918921069236">+91 89210 69236</a> &nbsp;·&nbsp;
+                    <a href="tel:+919074450256">+91 90744 50256</a>
+                </p>
+            </div>
+        </footer>
+
+        <button id="am-music" class="am-music" type="button" aria-label="Play music" title="Play music">♪</button>
+        <a href="#" id="back-to-top"></a>
+        <div id="preloader"><div class="preloader1"></div></div>
+    </div>
+
+    <audio id="am-audio" loop preload="none">
+        <source src="music/love-song.m4a" type="audio/mp4" />
+    </audio>
+
+    <!-- Template JS -->
+    <script src="js/jquery.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/jquery.isotope.min.js"></script>
+    <script src="js/easing.js"></script>
+    <script src="js/lenis.js"></script>
+    <script src="js/owl.carousel.js"></script>
+    <script src="js/jquery.countTo.js"></script>
+    <script src="js/wow.min.js"></script>
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <script src="js/enquire.min.js"></script>
+    <script src="js/jquery.stellar.min.js"></script>
+    <script src="js/jquery.plugin.js"></script>
+    <script src="js/jquery.countdown.js"></script>
+    <script src="js/animsition.min.js"></script>
+    <script src="js/designesia.js"></script>
+
+    <!-- Amal & Meenakshi -->
+    <script src="js/wedding-config.js?v=20261213a"></script>
+    <script src="js/wedding.js?v=20261213a"></script>
+</body>
+
+</html>
