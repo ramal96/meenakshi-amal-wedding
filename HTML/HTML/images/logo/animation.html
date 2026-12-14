@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Amal &amp; Meenakshi — logo animation</title>
+<style>
+  body{margin:0;display:grid;grid-template-columns:1fr 1fr;min-height:100vh;font:13px Georgia,serif}
+  .p{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px}
+  .light{background:#F6F1E4;color:#111}.dark{background:#111;color:#F6F1E4}
+  img{width:min(80%,520px)}
+  button{font:inherit;letter-spacing:.2em;background:none;color:inherit;border:1px solid currentColor;padding:8px 18px;cursor:pointer}
+</style></head><body>
+<div class="p light"><img src="logo-animated-light.svg" alt="Amal &amp; Meenakshi"><button>REPLAY</button></div>
+<div class="p dark"><img src="logo-animated-dark.svg" alt="Amal &amp; Meenakshi"><button>REPLAY</button></div>
+<script>
+  // re-requesting the SVG restarts its animation
+  document.querySelectorAll('button').forEach(b => b.onclick = () => {
+    const i = b.previousElementSibling, src = i.src.split('?')[0];
+    i.src = src + '?' + Date.now();
+  });
+</script>
+</body></html>
